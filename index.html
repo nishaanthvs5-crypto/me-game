@@ -9,7 +9,18 @@
 <body>
   <main class="game-container">
     <h1>Galleon Capstan</h1>
+
+    <div class="game-hud">
+      <p>Score: <span id="score">0</span></p>
+      <p>Level: <span id="level">1</span></p>
+    </div>
+
     <canvas id="game-canvas" width="800" height="500"></canvas>
+
+    <div class="game-controls">
+      <button id="start-btn" type="button">Start Game</button>
+      <button id="restart-btn" type="button">Restart</button>
+    </div>
   </main>
 
   <script src="script.js"></script>
